@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedGraph Analytics</title>
+    <link rel="stylesheet" href="style2.css">
+    <script defer src="app.js?v=9"></script>
+    <script defer src="userbar.js?v=1"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="images/logo.png" alt="MedGraph Analytics" class="logo-img">
+        </div>
+
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#plataforma" class="nav-link">Plataforma</a></li>
+                <li><a href="#soluciones" class="nav-link">Soluciones</a></li>
+                <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+                <li><a href="#beta" class="nav-link">Beta</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">MEDGRAPH ANALYTICS</h1>
+            <p class="hero-subtitle">Facilitamos la comunicación entre médicos y pacientes mediante visualización clara de diagnósticos, resultados y evolución clínica.</p>
+            <a href="#plataforma" class="btn-primary">Explorar plataforma</a>
+        </div>
+    </section>
+
+    <section id="plataforma" class="section-plataforma">
+        <div class="container">
+            <h2 class="section-title">Qué es MedGraph Analytics</h2>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p class="description">
+                        MedGraph Analytics es una plataforma que permite a los médicos visualizar y explicar diagnósticos, resultados y avances clínicos de manera clara y comprensible para sus pacientes.
+                    </p>
+                    <p>
+                        Nuestra herramienta transforma datos complejos en información visual intuitiva, facilitando la toma de decisiones médicas y mejorando la comunicación en cada consulta.
+                    </p>
+                </div>
+                <div class="image-content">
+                    <img src="images/imagen1.png" alt="visualización médica de MedGraph Analytics" class="section-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="soluciones" class="section-soluciones">
+        <div class="container">
+            <h2 class="section-title">¿Por qué elegir nuestra plataforma?</h2>
+            <div class="content-grid-reverse">
+                <div class="video-content">
+                    <div class="video-wrapper">
+                        <iframe
+                        width="560"
+                        height="315"
+                        src="https://www.youtube.com/embed/QJsl0TdgRLw?autoplay=1&mute=1&loop=1&playlist=QJsl0TdgRLw"
+                        title="YouTube video player"
+                        frameborder="0"
+                        allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                <div class="text-content">
+                    <p class="description">
+                        MedGraph Analytics optimiza la atención médica al convertir datos clínicos en dashboards visuales que ayudan al médico a explicar mejor cada diagnóstico y al paciente a entender su estado de salud.
+                    </p>
+                    <p class="description" id="extra-text" style="display: none;">
+                        La plataforma permite monitorear avances, detectar alertas tempranas y acompañar al paciente en su proceso, promoviendo decisiones informadas y un seguimiento continuo.
+                    </p>
+                    <button class="btn-secondary" id="leer-mas-btn">Leer más...</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-funciona" class="section-plataforma">
+        <div class="container">
+            <h2 class="section-title">Cómo funciona</h2>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p class="description">
+                        MedGraph conecta la información clínica del paciente, la analiza mediante inteligencia artificial y la presenta en dashboards claros que facilitan la explicación del médico y la comprensión del paciente.
+                    </p>
+                    <p>
+                        El sistema permite monitorear avances, identificar riesgos y generar alertas, ayudando a mantener un seguimiento constante y mejorar los resultados de salud.
+                    </p>
+                </div>
+                <div class="image-content">
+                    <img src="images/imagen2.png" alt="Dashboard clínico de MedGraph Analytics" class="section-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beta" class="section-beta">
+        <div class="container">
+            <div class="form-container">
+                <h2 class="form-title">Prueba la versión beta</h2>
+                <p class="form-subtitle">Descubre cómo mejorar la comunicación con tus pacientes y optimizar el seguimiento de sus resultados.</p>
+
+                <form id="beta-form" class="beta-form" novalidate>
+                    <div class="form-group">
+                        <label for="nombre" class="form-label">Nombre completo:</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            class="form-input"
+                            placeholder="Ingrese su nombre"
+                            required
+                        >
+                        <span class="error-message" id="nombre-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="institucion" class="form-label">Tipo de institución:</label>
+                        <select id="institucion" name="institucion" class="form-select" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="Clinica">Clínica</option>
+                            <option value="Hospital">Hospital</option>
+                            <option value="Consultorio">Consultorio</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                        <span class="error-message" id="institucion-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">¿Qué te interesa ver en la demo?</label>
+
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="intereses" value="Dashboard" class="checkbox-input">
+                                Dashboard clínico
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="intereses" value="IA" class="checkbox-input">
+                                Detección de riesgos con IA
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="intereses" value="Reportes" class="checkbox-input">
+                                Reportes y análisis
+                            </label>
+                        </div>
+                        <span class="error-message" id="intereses-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">¿Cómo prefieres la asesoría?</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="modalidad-asesoria" value="Virtual" class="radio-input">
+                                Asesoría virtual
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="modalidad-asesoria" value="Presencial" class="radio-input">
+                                Asesoría presencial
+                            </label>
+                        </div>
+                        <span class="error-message" id="modalidad-asesoria-error"></span>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section-soluciones">
+        <div class="container">
+            <h2 class="section-title">Conecta con MedGraph</h2>
+
+            <div class="social-contact">
+                <a href="#" class="social-item">
+                    <img src="images/linkedin.png" alt="LinkedIn" class="social-img">
+                    <span>LinkedIn</span>
+                </a>
+
+                <a href="#" class="social-item">
+                    <img src="images/instagram.png" alt="Instagram" class="social-img">
+                    <span>Instagram</span>
+                </a>
+
+                <a href="#" class="social-item">
+                    <img src="images/youtube.png" alt="YouTube" class="social-img">
+                    <span>YouTube</span>
+                </a>
+
+                <a href="#" class="social-item">
+                    <img src="images/facebook.png" alt="Facebook" class="social-img">
+                    <span>Facebook</span>
+                </a>
+
+                <a href="#" class="social-item">
+                    <img src="images/whatsapp.png" alt="WhatsApp" class="social-img">
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHATBOT MEDGRAPH -->
+    <div class="chatbot-container">
+        <button class="chatbot-toggle" id="chatbot-toggle">
+            Chat
+        </button>
+
+        <div class="chatbot-box" id="chatbot-box">
+            <div class="chatbot-header">
+                MedBot Assistant
+            </div>
+
+            <div class="chatbot-body" id="chatbot-body">
+                <div class="bot-message">
+                    Hola, soy MedBot. ¿Cómo puedo ayudarte?
+                </div>
+            </div>
+
+            <div class="chatbot-input-area">
+                <input
+                    type="text"
+                    id="chat-input"
+                    placeholder="Escribe tu consulta..."
+                    class="chat-input"
+                >
+
+                <button id="send-chat" class="send-chat-btn">
+                    Enviar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <h3>MedGraph Analytics</h3>
+                </div>
+                <p class="footer-copyright">© 2025 Todos los derechos reservados</p>
+            </div>
+            <div class="footer-column">
+                <h4 class="footer-heading">¿Tienes dudas?</h4>
+                <p class="footer-copyright">Soporte por WhatsApp</p>
+                <p class="footer-copyright">contacto@medgraph.com</p>
+            </div>
+            <div class="footer-column">
+                <h4 class="footer-heading">Legal</h4>
+                <p class="footer-copyright">Política de Privacidad</p>
+                <p class="footer-copyright">Política de Cookies</p>
+                <p class="footer-copyright">Términos y Condiciones</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
